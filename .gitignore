@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+node_modules/
+app/node_modules/
+app/dist/
+submissions/
+.env
+.env.*
+*.log
